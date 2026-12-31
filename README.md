@@ -1,8 +1,20 @@
-# سرمد — السيرفر
+<p align="center">
+  <img src="poster.png" alt="سرمد — السيرفر: Express، وWebSocket للمحادثة الصوتية المباشرة، وواجهات Gemini للمساعد والدروس." width="100%">
+</p>
 
 <div dir="rtl">
 
+# سرمد — السيرفر
+
+**Express، وWebSocket للمحادثة الصوتية المباشرة، وواجهات Gemini للمساعد والدروس.**
+
+<p align="center"><a href="https://www.sarmad.qd.je"><b>www.sarmad.qd.je</b></a></p>
+
 سيرفر منصة سرمد: Express بيخدم الواجهة، وWebSocket للمحادثة الصوتية المباشرة، وواجهات Gemini للمساعد والدروس والمعمل.
+
+## الملفات
+
+`server.js` السيرفر كله، `index.html` و `script.js` و `style.css` الواجهة، `admin.html` لوحة الإدارة، `sw.js` للعمل أوفلاين، و `metadata.json` و `manifest.webmanifest` لبيانات التطبيق.
 
 ## التشغيل
 
@@ -43,9 +55,5 @@ npm start               # على http://localhost:3000
 | `WS /api/live` | المحادثة الصوتية المباشرة مع Gemini |
 
 `/admin` بيوّدي على `admin.html`، وأي مسار تاني بيرجع الواجهة (`index.html`).
-
-## الملفات
-
-`server.js` السيرفر كله، `index.html` و `script.js` و `style.css` الواجهة، `admin.html` لوحة الإدارة، `sw.js` للعمل أوفلاين، و `metadata.json` و `manifest.webmanifest` لبيانات التطبيق.
 
 </div>
