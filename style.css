@@ -1,16 +1,16 @@
 /* ============ FONTS ============ */
 /* عناوين — headings */
 /* نصوص — body text: رفيع (light/regular) + ضخم (bold), same family, two weights */
-@font-face{font-family:'AppTitles','AppTitles2';src:url('https://files.catbox.moe/uqr0yx.otf') format('opentype');font-weight:700;font-display:swap;}
-@font-face{font-family:'AppTitles2';src:url('https://files.catbox.moe/flmb6d.otf') format('opentype');font-weight:700;font-display:swap;}
-@font-face{font-family:'AppBody','AppBody2';src:url('https://files.catbox.moe/2k6107.otf') format('opentype');font-weight:400;font-display:swap;}
-@font-face{font-family:'AppBody2';src:url('https://files.catbox.moe/4rjalb.otf') format('opentype');font-weight:400;font-display:swap;}
-@font-face{font-family:'AppDate';src:url('https://files.catbox.moe/koigd8.ttf') format('truetype');font-weight:400;font-display:swap;}
-@font-face{font-family:'AppBody','AppBody2';src:url('https://files.catbox.moe/uqr0yx.otf') format('opentype');font-weight:700;font-display:swap;}
+@font-face{font-family:'AppTitles','AppTitles2';src:url('fonts/uqr0yx.otf') format('opentype');font-weight:700;font-display:swap;}
+@font-face{font-family:'AppTitles2';src:url('fonts/flmb6d.otf') format('opentype');font-weight:700;font-display:swap;}
+@font-face{font-family:'AppBody','AppBody2';src:url('fonts/2k6107.otf') format('opentype');font-weight:400;font-display:swap;}
+@font-face{font-family:'AppBody2';src:url('fonts/4rjalb.otf') format('opentype');font-weight:400;font-display:swap;}
+@font-face{font-family:'AppDate';src:url('fonts/koigd8.ttf') format('truetype');font-weight:400;font-display:swap;}
+@font-face{font-family:'AppBody','AppBody2';src:url('fonts/uqr0yx.otf') format('opentype');font-weight:700;font-display:swap;}
 /* ملاحظات — notes / long-form lesson content */
-@font-face{font-family:'AppArticles';src:url('https://files.catbox.moe/zhyu9p.otf') format('opentype');font-weight:400;font-display:swap;}
+@font-face{font-family:'AppArticles';src:url('fonts/zhyu9p.otf') format('opentype');font-weight:400;font-display:swap;}
 /* التواريخ والوقت — dates & time */
-@font-face{font-family:'AppSub';src:url('https://files.catbox.moe/yzud6z.otf') format('opentype');font-weight:400;font-display:swap;}
+@font-face{font-family:'AppSub';src:url('fonts/yzud6z.otf') format('opentype');font-weight:400;font-display:swap;}
 
 /* ============ TOKENS — clean white Apple palette, light only ============ */
 :root{
